@@ -1,0 +1,8 @@
+feature,missing_before_imputation,outlier_count_iqr,normalized_min,normalized_max
+PERMA,0,0,0.0,1.0
+DSES,0,4,0.0,1.0
+SME_affective,1,1,0.0,0.9999999999999999
+SME_behavioral,0,7,0.0,1.0
+SME_cognitive,0,0,0.0,1.0
+Motivation_intrinsic,0,0,0.0,1.0
+Motivation_extrinsic,0,1,0.0,0.9999999999999998

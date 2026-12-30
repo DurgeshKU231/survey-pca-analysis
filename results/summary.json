@@ -1,0 +1,13 @@
+{
+  "input_rows": 130,
+  "input_columns": 74,
+  "selected_features": 7,
+  "missing_before_imputation": 1,
+  "missing_after_imputation": 0,
+  "pca_output_shape": [
+    130,
+    5
+  ],
+  "retained_variance_pct": 88.7962,
+  "feature_reduction_pct": 28.5714
+}
