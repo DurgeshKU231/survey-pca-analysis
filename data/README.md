@@ -1,0 +1,1 @@
+Input: the coursework file named `Frankenfield et al. Data for deposit_Jan 2026.csv`. Copy your authorized local copy to `survey.csv`. This repository intentionally excludes the raw respondent-level file. Do not redistribute it unless its license and privacy terms permit it.
